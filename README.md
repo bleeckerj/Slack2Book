@@ -168,3 +168,16 @@ Use these tools to process the exported files from Slack channels and generate p
 MIT
 
 Made with ☕ by Julian Bleecker.
+
+## Next Steps: Turn Your Exported Files Into a Book
+
+After exporting your Slack data and files, you may want to create a printable or shareable book from the exported files (images, PDFs, videos, etc.).  
+For this, check out the [Files2Book](https://github.com/bleeckerj/Files2Book) repository. Files2Book can take the exported files from a Slack channel and automatically generate a PDF book, converting each file into one or more pages. It supports images, PDFs, and even videos (by generating grids of video frames).
+
+**Workflow Example:**
+1. Use SlackExporter to export your messages and files.
+2. Use `slack2pdf.py` to create a transcript PDF of the messages.
+3. Use [Files2Book](https://github.com/bleeckerj/Files2Book) to create a PDF book from the exported files directory.
+4. Optionally, combine the transcript PDF and the Files2Book PDF using a PDF editor for a complete archive.
+
+See the Files2Book README for more details and usage instructions.
