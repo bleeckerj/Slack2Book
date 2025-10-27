@@ -1,6 +1,6 @@
 # SlackExporter
 
-A robust toolkit for exporting Slack workspace data, including messages, files, user metadata, and avatars. Designed for administrators who need to archive or analyze Slack content.
+A robust toolkit for exporting Slack workspace data, including messages, files, user metadata, and avatars. Designed for administrators who need to archive or analyze Slack content. Which is another way of saying that this is a tool for persisting Slack data outside of Slack, for posterity, analysis, or just because you want to have a tangible copy that weighs something to represent the effort, time, sweat, and tears that went into realizing a dream, or perhaps your bosses dream.
 
 ## Features
 - Export messages from public and private channels where the bot is a member
@@ -126,9 +126,11 @@ python list_channels_metadata.py
 
 ## Simple Slack PDF Transcript
 
-This workspace includes `slack2pdf.py`, a script to convert the Slack JSON exports that the above tools produce into printable PDF transcripts with user avatars, timestamps, and message text.
+This repo also includes `slack2pdf.py`, a script to convert the Slack JSON exports that the above tools produce into printable PDF files that are like running transcripts including user avatars, timestamps, and message text.
 
 This script makes the books (almost — no covers, no representation of the visual assets). To do the visual assets you'll want to look at the [pdf-to-grid-of-images](https://github.com/bleeckerj/pdf-to-grid-of-images) repository. To do the covers — well...at the moment, you'll want to do that by hand!
+
+You could also look at the repository [Files2Book](https://github.com/bleeckerj/Files2Book) which you can then point at the directory containing the files for a specific channel. Files2Book will then create a PDF representing the files. It will do this by heuristically converting each file into a page or pages in that PDF. It can handle most file types that would have a reasonable representation as a page in a book, with no specific semantics other than I suppose what you might expect: an image becomes an image page, a PDF becomes one or more PDF pages, a video becomes an overview grid of frames from the video (with more complicated options available — read the README for Files2BOok for specifics). You can set margins and page sizes and so on. You can then use a PDF editing tool or similar to combine the Slack transcript PDF with the Files2Book generated PDF to create a more complete representation of the channel's content.
 
 ### Features
 
@@ -164,3 +166,5 @@ Use these tools to process the exported files from Slack channels and generate p
 
 ## License
 MIT
+
+Made with ☕ by Julian Bleecker.
