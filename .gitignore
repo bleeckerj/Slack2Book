@@ -20,6 +20,7 @@ users.json
 channels.json
 exported_channels.json
 export_config.json
+.slack-export.lock
 avatars/
 files/
 
